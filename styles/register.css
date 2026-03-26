@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+span{
+    display: inline-block;
+    width: 150px;
+}
+.error-name{
+    color: red;
+    margin-left: 150px;
+    display: none;
+}
+.error-email{
+    color: red;
+    margin-left: 150px;
+    display: none;
+}
+.error-password{
+    color: red;
+    margin-left: 150px;
+    display: none;
+}
+.error-confirm-password{
+    color: red;
+    margin-left: 150px;
+    display: none;
+}

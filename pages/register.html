@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../js/register.js" defer></script>
+    <link rel="stylesheet" href="../styles/register.css">
+</head>
+<body>
+    <h1>Trang đăng ký</h1>
+    <!-- trang đăng ký tài khoản của trang thương mại điện tử
+    1. Lưu danh sách user: local storage
+    2. Danh sách user dùng cái gì để chứa? Mảng
+    3. Từng user là object, Đối Tượng
+        + id
+        + name
+        + email
+        + password
+    -->
+    <form action="">
+        <span>Tên người dùng:</span>
+        <input type="text" id="username" placeholder="nhập tên"><br>
+        <p class="error-name">tên không được để trống</p>
+        <span>Email:</span>
+        <input type="email" id="email" placeholder="nhập email"><br>
+        <p class="error-email">email không đúng định dạng</p>
+        <span>Mật Khẩu:</span>
+        <input type="password" id="password" placeholder="nhập mật khẩu"><br>
+        <p class="error-password">Mật khẩu phải trên 8 ký tự</p>
+        <span>Xác nhân mật khẩu:</span>
+        <p class="error-confirm-password">Mật khẩu không trùng khớp!</p>
+        <input type="password" id="confirmPassword" placeholder="xác nhận lại mật khẩu"><br>
+        <button onclick="register()">Đăng ký??????</button>
+        <p></p>
+    </form>
+</body>
+</html>
